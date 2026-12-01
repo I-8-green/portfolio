@@ -1,10 +1,9 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Redesign with R-1234yf
+description: Redesigning an automobile air-conoditoning system from R-134a to R-1234yf while maintaining the same evaporator cooling capacity.  
 technologies:
-  - SolidWorks
-  - Machining
+  -R-1234yf property tables
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
