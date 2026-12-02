@@ -5,12 +5,9 @@ description: Redesigning an automobile air-conoditoning system from R-134a to R-
 technologies:
   -R-1234yf property tables
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/r1234yf-cycle-diagram.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
-
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
 
 A manufacturer requested the use of R-1234yf instead of R-134a in the airpconditioning system of an automobile. In order to replace the system with the same evaporator cooling capacity and evaporator and condenser saturation pressures, I had to conduct a number of calculations. 
 
@@ -32,7 +29,7 @@ After determining the four states, I then calculated the performance of R-1234yf
 I learned that changing the refrigerant may require changes to the compressor and expansion valve, even if the cooling capacity and evaporator temperature are unchanged. 
 ![Handwritten note on how refrigerant changes affect compressor and expansion valve design](/assets/images/r1234yf-refrigerant-note.jpg)
 
-The changes required to convert the system came from teh R-1234yf property table at 5 and 50 degrees celsius. The given pressures, enthalpies, and specific volumes led to changess in mass flow rate, compressor inlet volumetric flow rate, compressor power, cooling COP, and condensor heat rejection. 
+The changes required to convert the system came from the R-1234yf property table at 5 and 50 degrees celsius. The given pressures, enthalpies, and specific volumes led to changes in mass flow rate, compressor inlet volumetric flow rate, compressor power, cooling COP, and condensor heat rejection. 
 
 Below is a R-134a vs R-1234yf performance comparison table, summing up my findings: 
 
