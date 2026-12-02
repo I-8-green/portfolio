@@ -5,7 +5,7 @@ description: Redesigning an automobile air-conoditoning system from R-134a to R-
 technologies:
   -R-1234yf property tables
 featured: false   # change to true to always show this project on your home page
-image: <img src="/assets/images/r1234yf-cycle-diagram.jpg" alt="Refrigeration cycle diagram" style="max-width: 100%; height: auto;">
+image: /assets/images/r1234yf-cycle-diagram.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
