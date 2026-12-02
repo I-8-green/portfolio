@@ -9,9 +9,6 @@ image: /assets/images/spaceship-design.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 A manufacturer requested the use of R-1234yf instead of R-134a in the airpconditioning system of an automobile. In order to replace the system with the same evaporator cooling capacity and evaporator and condenser saturation pressures, I had to conduct a number of calculations. 
 
 I began with calculating the R-1234yf operating pressures: 
