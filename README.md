@@ -4,7 +4,7 @@ This template is the start of your professional portfolio. It is also part of yo
 
 You only need to set it up once, and then your work is a loop: **Edit** your files &rarr; **Preview** the portfolio site on your own screen &rarr; **Publish** it to the web by pushing to GitHub.
 
----
+--- 
 
 ## Set Up Your Portfolio (do this once)
 
