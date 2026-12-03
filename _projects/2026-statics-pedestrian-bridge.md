@@ -84,7 +84,7 @@ Utilizing Contech Engineered Solutions "Pedestrian Truss & Rolled Girder Referen
 
 Implementing this area change and recalculating the self-weight force of my members, I found the following max deflection and stress results: 
 ![Full analysis spreadsheet]({{ '/assets/images/14_full_analysis_spreadsheet.jpg' | relative_url }})
-Above is my full spreadsheet, including self-weight and total truss weight details.  
+Above is my full spreadsheet, including self-weight and total truss weight details.  The maximum stress was measured in member DF at 7.64MPa, way below the maximum allowable 125MPa for a structural steel beam. The maximum deflection was measured in joint E at 0.76mm, way below the maxmimum allowable 25mm deflection. 
 
 7. Final Thoughts and Engineering Recommendations: 
 In conclusion, my structural steel pedestrian bridge with a .00217m^2 cross section satisfies the city of Ithaca's design requirements. It is important to note that I did not take into account buckling in my analysis. While this was not required for this specific project, if I were to take this design further I would be sure to check for buckling as well. If the bridge is to be built, testing that the bridge members under compression don't fail in buckling (maxing out the material strength limit) would be a necessary step. 
