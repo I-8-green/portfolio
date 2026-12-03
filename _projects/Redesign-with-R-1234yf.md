@@ -9,7 +9,7 @@ image: /assets/images/r1234yf-cycle-diagram.jpg
 imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
 ---
 
-A manufacturer requested the use of R-1234yf instead of R-134a in the airpconditioning system of an automobile. In order to replace the system with the same evaporator cooling capacity and evaporator and condenser saturation pressures, I had to conduct a number of calculations. 
+A manufacturer requested the use of R-1234yf instead of R-134a in the airconditioning system of an automobile. In order to replace the system with the same evaporator cooling capacity and evaporator and condenser saturation pressures, I had to conduct a number of calculations. 
 
 I began with calculating the R-1234yf operating pressures: 
 
