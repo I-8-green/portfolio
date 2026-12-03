@@ -77,7 +77,7 @@ It was after conducting my first round of tests that I realized that I didn't ch
 ![Iterations and deflection changes at D and F]({{ '/assets/images/12_iterations_deflection_changes_D_F.jpg' | relative_url }})
 
 ![Unit load table at joints D and F]({{ '/assets/images/13_unit_load_table_joints_D_F.jpg' | relative_url }})
-Above is the unit load table at joints D and F. 
+Here is the unit load table at joints D and F. 
 
 Cross-Sectional Area Design Iteration: 
 Utilizing Contech Engineered Solutions "Pedestrian Truss & Rolled Girder Reference Guide" I learned that a realistic cross section for floor beams of structural seel bridges was .00217m^2 (based off of HSS 4x4x1/4, a cross section used in their 41' (about 12m) Arondale AZ structural steel bridge). 
