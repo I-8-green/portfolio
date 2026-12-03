@@ -8,7 +8,7 @@ technologies:
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/17_final_design_drawing_truss_elevation_hss_section.jpg
 imagealt: 
-----
+---
 Designing a pedestrian bridge was a challenge that brought together a number of topics from my Statics and Mechanics of Materials class. I went through the engineering design process, beginning with brainstorming truss geometries and materials and before entering stages of testing and design iteration. It was a learning experience: I improved my coding skills in googlesheets in order to aid with my many calculations. Coding is very helpful when having to complete similar calculations over and over, such as a method of joints and unit load analysis. I proud to have designed a structual steel pedestrian bridge that not only meets the design requirements, but takes into account user experience.  Ithaca is gorges and with that in mind I planned a bridge that grants pedestrians unobstructed views of the surrounding upstate NY nature!
 
 Design Steps: 
