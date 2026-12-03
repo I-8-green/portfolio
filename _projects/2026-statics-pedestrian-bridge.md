@@ -59,7 +59,7 @@ For my first calculation, when setting up my googlesheet, I chose an arbitrary c
 At this point in my process I realized that I had to account for the self-weight of my members, which would impact joint deflection as well. To calculate the self weight, I multiplied (9.81m/s^2 x member length x area x density of structural steel), which I plugged into my spreadsheet.
 Here is the ordered list of the self-weights of my members given the original .09m^2 cross section: 
 ![Self weight column values]({{ '/assets/images/15_self_weight_column_values.jpg' | relative_url }})
- I then recalculated my joint deflections: 
+ 
 ![Total deflections, recalculated]({{ '/assets/images/09_total_deflections_recalculated.jpg' | relative_url }})
 
 5. Stress Calculation: 
