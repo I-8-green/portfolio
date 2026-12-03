@@ -80,7 +80,7 @@ It was after conducting my first round of tests that I realized that I didn't ch
 Here is the unit load table at joints D and F. 
 
 Cross-Sectional Area Design Iteration: 
-Utilizing Contech Engineered Solutions "Pedestrian Truss & Rolled Girder Reference Guide" I learned that a realistic cross section for floor beams of structural seel bridges was .00217m^2 (based off of HSS 4x4x1/4, a cross section used in their 41' (about 12m) Arondale AZ structural steel bridge). 
+Utilizing Contech Engineered Solutions "Pedestrian Truss & Rolled Girder Reference Guide" I learned that a realistic cross section for floor beams of structural steel bridges is .00217m^2 (based off of HSS 4x4x1/4, a cross section used in their 41' (about 12m) Arondale AZ structural steel bridge). 
 
 Implementing this area change and recalculating the self-weight force of my members, I found the following max deflection and stress results: 
 ![Full analysis spreadsheet]({{ '/assets/images/14_full_analysis_spreadsheet.jpg' | relative_url }})
