@@ -6,7 +6,7 @@ technologies:
   -R-1234yf property tables
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/r1234yf-cycle-diagram.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+imagealt: 
 ---
 
 A manufacturer requested the use of R-1234yf instead of R-134a in the airconditioning system of an automobile. In order to replace the system with the same evaporator cooling capacity and evaporator and condenser saturation pressures, I had to conduct a number of calculations. 
