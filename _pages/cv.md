@@ -33,7 +33,8 @@ I am a mechanical engineering student at Cornell University pursing a business m
 - **Pedestrian Bridge**:  
   *Designed a lightweight, 12m long pedestrian bridge across a narrow gorge, supporting pedestrians safely while minimizing the amount of material used in its construction*  
   -Followed engineering design process to create a pedestrian bridge that met the design requirements. 
-**Redesign with R-1234yf**:  
+
+- **Redesign with R-1234yf**:  
   *Calculated impact of replacing R-134a with R-1234yf in the airconditioning system of an automobile.*  
   -I learned that changing the refrigerant may require changes to the compressor and expansion valve, even if the cooling capacity and evaporator temperature are unchanged. 
   
