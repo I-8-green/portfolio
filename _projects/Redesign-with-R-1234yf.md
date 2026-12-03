@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Redesign with R-1234yf
-description: Redesigning an automobile air-conoditoning system from R-134a to R-1234yf while maintaining the same evaporator cooling capacity.  
+description: Redesigning an automobile air-conditoning system from R-134a to R-1234yf while maintaining the same evaporator cooling capacity.  
 technologies:
   -R-1234yf property tables
 featured: false   # change to true to always show this project on your home page
