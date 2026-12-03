@@ -56,7 +56,7 @@ Here is my unit load calculation for joint B, which I completed for the other to
 ![Unit load table at joint B]({{ '/assets/images/07_unit_load_table_joint_B.jpg' | relative_url }})
 Above is the organized table of my unit load findings. 
 
-For my first calculation, when setting up my googlesheet, I chose an arbitrary cross sectional area of .09m^2. After conducting research on pedestrian bridge materals, I decided to chose structural steel. Structural steel is lighter than wood, durable, and easier to assemble compared to other construction materials. I later researched and implemented a more realistic cross section (which I will discuss later in my iterations section). Here is my first deflection calculation based off of soley the applied load: 
+For my first calculation, when setting up my googlesheet, I chose an arbitrary cross sectional area of .09m^2. After conducting research on pedestrian bridge materals, I decided to chose structural steel. Structural steel is lighter than wood, durable, and easier to assemble compared to other construction materials. I later researched and implemented a more realistic cross section (which I will discuss later in my iterations section). Here is my first deflection calculation based off of the applied load: 
 ![Joint deflections, initial]({{ '/assets/images/08_joint_p_deflections_initial.jpg' | relative_url }})
 
 
