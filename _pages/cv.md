@@ -17,7 +17,7 @@ I am a mechanical engineering student at Cornell University pursing a business m
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
+  *Bachelor of Science in Mechanical Engineering*  
   Graduation: May, 2029
 
 ---
