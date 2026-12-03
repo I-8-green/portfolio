@@ -1,4 +1,4 @@
-----
+---
 layout: project
 title: Pedestrian Bridge 
 description: The Ithaca community is planning to construct a lightweight, 12m long pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. I have been hired to develop a suitable truss design! 
