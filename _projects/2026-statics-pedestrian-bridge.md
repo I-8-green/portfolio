@@ -66,7 +66,7 @@ Here is the ordered list of the self-weights of my members given the original .0
 I calculated stress as Total Force (= self-weight force x applied force) divided by area. In order to calculate the self-weight force, I had to distribute member self-weights to each joint, then distribute these forces to each member. Here is an example self-weight force calcualtion for members AB and AC: 
 ![Joint A self-weight example]({{ '/assets/images/10_joint_A_self_weight_example.jpg' | relative_url }})
 
-Here are the results of my stress calcualtion utilizing the original .09m^2 cross section: 
+The results of my stress calcualtion utilizing the original .09m^2 cross section: 
 ![Member stress table in MPa]({{ '/assets/images/11_member_stress_table_MPa.jpg' | relative_url }})
 
 My results fit the design requirements (all stresses were far below the required maximum of 125MPa for structural steel given the factor of safety of 2). Yet, I remembered that my cross-sectional area was unrealistic. 
