@@ -23,7 +23,7 @@ I am a mechanical engineering student at Cornell University pursing a business m
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, ANSYS, GitHub, Anthropic Claude, Vercel V0, n8n Microsoft Office Suite 
+- **Software:** Autodesk Fusion 360, ANSYS, GitHub, Anthropic Claude, Vercel V0, n8n, Microsoft Office Suite 
 - **Programming:** Python  
 
 
