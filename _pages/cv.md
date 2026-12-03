@@ -5,7 +5,7 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[https://drive.google.com/file/d/1WYiT9dTaMU8sAu5RFkPMgRDccPVd-_Am/view?usp=drive_link]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV (PDF)]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
 
 
 ---
