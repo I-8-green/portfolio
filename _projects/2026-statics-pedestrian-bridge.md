@@ -21,7 +21,7 @@ Design Steps:
 7. Final Solution 
 
 1.
-I began with brainstorming a truss design. Before getting into dimmensions, I did a deep dive of common industry truss geometries. I narrowed down my top contenders to a Warren, Pratt, Howe, and K-Truss, depicted below. I decided to pursue Warren truss design as it utilizes less members (ideally lowering the self-weight of the bridge and cost of fabrication.) 
+I began with brainstorming a truss design. Before getting into dimmensions, I did a deep dive of common industry truss geometries. I narrowed down my top contenders to a Warren, Pratt, Howe, and K-Truss, depicted below. I decided to pursue a Warren truss design as it utilizes less members (ideally lowering the self-weight of the bridge and cost of fabrication.) 
 ![Truss types: Warren, Pratt, Howe, K-Truss]({{ '/assets/images/01_truss_types_warren_pratt_howe_k_truss.jpg' | relative_url }})
 
 I was inspired by figure 6.25 in my Statics and Mechanics of Solids textbook, where the truss is inverted. With an inverted truss, pedestrians have unobstructed views of their surroundings, a very appealing factor given Ithaca's beautiful nature. Safety barriers could of course be installed, but they wouldn't have to carry any structural load, something that appealed to me as a designer and engineer.
