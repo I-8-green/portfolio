@@ -34,3 +34,6 @@ The changes required to convert the system came from the R-1234yf property table
 Below is a R-134a vs R-1234yf performance comparison table, summing up my findings: 
 
 ![R-134a vs R-1234yf performance comparison table]({{ '/assets/images/r134a_vs_r1234yf_performance_v2.jpg' | relative_url }})
+
+Final Discussion: 
+The refrigerant R-1234yf's refrigeration effect had a large percentage difference compared to R-134a: A decrease of about 25%. This led to the 33% increase in mass flow rate for R-1234yf calculated in part 2c. My model has some limitations that are important, especially as engineers, to be aware of. Pressure losses in the condenser, evaporator, and connecting lines were assumed negligible as were changes in kinetic and potential energy.  The model also assumes 75% compressor isentropic efficiency, steady-state operation, zero suction superheat, zero liquid subcooling, and assumes the expansion valve is completely isenthalpic (stray heat transfer may occur in the real world). R-1234yf's 33% higher mass flow rate will lead to higher fluid velocities (velocity = volumetric flow rate divided by cross-sectional area of tube), resulting in higher frictional pressure drops. This may lead to a resulting efficiency lower than the calculated theoretical efficiency. 
