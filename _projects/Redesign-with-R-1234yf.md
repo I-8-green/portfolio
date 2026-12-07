@@ -16,15 +16,15 @@ I began with calculating the R-1234yf operating pressures:
 - Evaporator pressure: 3.73 bar (absolute)
 - Condenser pressure: 13.02 bar (absolute)
 - Compressor pressure ratio: 3.49
-![Worksheet for determining R-1234yf operating pressures from saturation tables]({{ '/assets/images/r1234yf-part-a-operating-pressures.jpg' | relative_url }})
+![Worksheet for determining R-1234yf operating pressures from saturation tables]({{ '/assets/images/Part_A_R1234yf_Operating_Pressures.jpg' | relative_url }})
 
 I then determined the four thermodynamic states finding their respective enthalpies and other requested properties: 
 
-![Worksheet listing the four thermodynamic states and the state table]({{ '/assets/images/r1234yf-part-b-thermo-states.jpg' | relative_url }})
+![Worksheet listing the four thermodynamic states and the state table]({{ '/assets/images/Part_B_R1234yf_Thermodynamic_States.jpg' | relative_url }})
 
 After determining the four states, I then calculated the performance of R-1234yf. 
 
-![Worksheet with R-1234yf performance results and the R-134a comparison]({{ '/assets/images/r1234yf-parts-c-d-performance.jpg' | relative_url }})
+![Worksheet with R-1234yf performance results and the R-134a comparison]({{ '/assets/images/Part_C_D_R1234yf_Performance_Conversion.jpg' | relative_url }})
 
 I learned that changing the refrigerant may require changes to the compressor and expansion valve, even if the cooling capacity and evaporator temperature are unchanged. 
 ![Handwritten note on how refrigerant changes affect compressor and expansion valve design]({{ '/assets/images/r1234yf-refrigerant-note.jpg' | relative_url }})
