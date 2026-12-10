@@ -90,7 +90,7 @@ Utilizing Contech Engineered Solutions "Pedestrian Truss & Rolled Girder Referen
 
 Implementing this area change and recalculating the self-weight force of my members, I found the following max deflection and stress results: 
 ![Full analysis spreadsheet]({{ '/assets/images/14_full_analysis_spreadsheet.jpg' | relative_url }})
-Above is my full spreadsheet, including self-weight and total truss weight details.  The maximum stress was measured in member DF at 7.64MPa, way below the maximum allowable 125MPa for a structural steel beam. This member accounts for the lowest factor of safety (without taking into account buckling) in the truss: the 250MPa yield stress limit divided by 7.64MPa is results in a factor of safety of about 33, way above the required 2. The maximum deflection was calculated in joint E at 0.76mm, way below the maxmimum allowable 25mm deflection. 
+Above is my full spreadsheet, including self-weight and total truss weight details.  The maximum stress was measured in member DF at 7.64MPa, way below the maximum allowable 125MPa for a structural steel beam. This member accounts for the lowest factor of safety (without taking into account buckling) in the truss: the 250MPa yield stress limit divided by 7.64MPa results in a factor of safety of about 33, way above the required 2. The maximum deflection was calculated in joint E at 0.76mm, way below the maxmimum allowable 25mm deflection. 
 
 7.
 Final Thoughts and Engineering Recommendations: 
